@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Samuel Temitope CV</title>
+</head>
+<body>
+
+    <center>
+        <h1>OBATERU SAMUEL TEMITOPE</h1>
+        <img src="https://via.placeholder.com/150" width="150" alt="Profile Picture">
+        <p>
+            Email: <a href="mailto:Thopsydon@gmail.com">Thopsydon@gmail.com</a> |
+            Phone: 08148514982 |
+            Location: Ado-Ekiti, Nigeria
+        </p>
+    </center>
+
+    <hr>
+
+    <h2>Career Objective</h2>
+    <p>
+        A motivated and hardworking individual seeking opportunities to apply my skills
+        in data entry and office tools while contributing to organizational growth.
+    </p>
+
+    <hr>
+
+    <h2>Education</h2>
+    <table border="1" width="100%">
+        <tr>
+            <th>Institution</th>
+            <th>Qualification</th>
+        </tr>
+        <tr>
+            <td>Anglican High School</td>
+            <td>Secondary Education</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Data Entry</li>
+        <li>Microsoft Word</li>
+        <li>Basic Computer Operations</li>
+    </ul>
+
+    <hr>
+
+    <h2>Work Experience</h2>
+    <p><strong>IT Student</strong> - Old Governor Office, Ado-Ekiti</p>
+
+    <hr>
+
+    <h2>Hobbies</h2>
+    <ul>
+        <li>Singing</li>
+        <li>Learning New Skills</li>
+    </ul>
+
+    <hr>
+
+    <h2>Online Presence</h2>
+    <p>
+        GitHub: <a href="https://github.com/">https://github.com/yourusername</a>
+    </p>
+
+    <hr>
+
+    <center>
+        <p>© 2026 Samuel Temitope</p>
+    </center>
+
+</body>
+</html>
